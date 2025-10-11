@@ -1,6 +1,6 @@
 ﻿Car_Name,KM driven,Year,Fuel,Transmission,Price,Location
 Hyundai Elite i20,23670,2019,Petrol,Manual,4.76,New Delhi
-Hyundai VENUE,57130,2020,Petrol,Manual,5.53,New Delhi
+Hyundai VENUE,57130,2020,Petrol,Manual,5.53,New Delhi 
 Hyundai Grand i10,51492,2018,Petrol,Manual,3.22,Rajouri Garden
 Hyundai NEW I20,28060,2021,Petrol,Manual,6.56,New Delhi
 Hyundai Elite i20,67820,2016,Petrol,Manual,3.69,New Delhi
@@ -79,3 +79,4 @@ Hyundai VENUE,76790,2021,Petrol,Manual,6,Ghaziabad
 Hyundai GRAND I10 NIOS,39020,2020,Petrol,Manual,4.38,Ghaziabad
 Hyundai Creta,28100,2024,Petrol,Manual,16,Greater Noida
 Hyundai Creta,32990,2024,Petrol,Manual,15.45,Greater Noida
+
